@@ -59,6 +59,7 @@ After every meaningful change: rebuild (or keep `dev` running) and **Reload** th
 5. Empty query shows validation and opens no tabs.
 6. Uncheck some engines, close popup, reopen → same checkboxes remain.
 7. Select text on a page → context menu **Search “…” with Multi Search** opens tabs for the remembered selection.
+8. Address bar: `multi` + Tab/Space + query (e.g. `multi weather`) → Enter opens the same remembered engines.
 
 ## Do / don’t
 
@@ -71,12 +72,11 @@ After every meaningful change: rebuild (or keep `dev` running) and **Reload** th
 
 ## Suggested follow-ups
 
-- Omnibox keyword
 - Optional Chrome Web Store publish path
 
 ## Current work
 
-- Tag → Edge Add-ons publish workflow (`.github/workflows/edge-publish.yml`); next `bun run release` exercises it
+- Omnibox keyword `multi` shipped in tree; next documented follow-up is Chrome Web Store publish
 
 ## Learned preferences
 
@@ -92,3 +92,4 @@ After every meaningful change: rebuild (or keep `dev` running) and **Reload** th
 - Google AI Mode URL uses `udm=50`; Bing Copilot Search uses `/copilotsearch`
 - Kilo Gateway default base URL: `https://api.kilo.ai/api/gateway`
 - `v*` tags trigger Edge upload+publish in GitHub Actions (zip built in CI)
+- Omnibox keyword is `multi` (manifest `omnibox`); Enter always opens new tabs via the same remembered-engine path as the context menu

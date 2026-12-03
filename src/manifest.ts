@@ -27,6 +27,9 @@ export default defineManifest({
   chrome_url_overrides: {
     newtab: 'newtab.html',
   },
+  omnibox: {
+    keyword: 'multi',
+  },
   permissions: ['storage', 'contextMenus'],
   optional_host_permissions: ['https://*/*', 'http://localhost/*'],
 })

@@ -15,6 +15,7 @@ Built with Vite + React (`create-chrome-ext`).
 - Remembers which engines you last checked (`chrome.storage.sync`)
 - New Tab page replaced with the same Multi Search hub
 - Right-click selected text → **Search “…” with Multi Search**
+- Address bar keyword `multi` (e.g. `multi weather`) opens the same remembered engines
 - Options page to enable, reorder, edit, and add custom engines (`{query}` URL templates)
 - Defaults: Google, Bing, DuckDuckGo, Brave Search, Ecosia, Yahoo (+ AI engines disabled)
 
@@ -58,8 +59,9 @@ Reload the extension after rebuilds.
 5. Empty query shows validation and opens no tabs
 6. Uncheck engines, close popup, reopen → same checkboxes remain
 7. Select text on a page → context menu opens tabs for the remembered selection
-8. Toggle **AI** mode → Google/Bing open AI search URLs; enable Google AI Mode / Bing Copilot in Options if you want them as separate engines
-9. Options → AI provider: save a base URL + key, grant host permission, then search from the new tab to see an inline answer
+8. Address bar: type `multi`, Tab/Space, then a query (e.g. `multi weather`) → Enter opens tabs for the remembered selection
+9. Toggle **AI** mode → Google/Bing open AI search URLs; enable Google AI Mode / Bing Copilot in Options if you want them as separate engines
+10. Options → AI provider: save a base URL + key, grant host permission, then search from the new tab to see an inline answer
 
 See also [AGENTS.md](./AGENTS.md) for contributor / AI-agent notes.
 
