@@ -9,6 +9,10 @@ Summary
   5. version timestamp follow the yyyy.MM.dd format
 ```
 
+## 0.3.3 [2026.12.03]
+
+- feat: address-bar keyword multi for remembered engines
+
 ## 0.3.2 [2026.11.26]
 
 - ci: Edge Add-ons publish workflow on v* tags
